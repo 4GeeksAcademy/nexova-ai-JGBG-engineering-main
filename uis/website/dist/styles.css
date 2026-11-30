@@ -44,7 +44,6 @@
     --container-sm: 24rem;
     --container-2xl: 42rem;
     --container-3xl: 48rem;
-    --container-4xl: 56rem;
     --container-7xl: 80rem;
     --text-sm: 0.875rem;
     --text-sm--line-height: calc(1.25 / 0.875);
@@ -725,9 +724,9 @@
     --tw-outline-style: none;
     outline-style: none;
   }
-  .placeholder\:text-slate-400 {
+  .placeholder\:text-slate-600 {
     &::placeholder {
-      color: var(--color-slate-400);
+      color: var(--color-slate-600);
     }
   }
   .focus-within\:border-cyan-700 {
