@@ -1,0 +1,12 @@
+{
+  "extends": "./packages/domain-models/tsconfig.json",
+  "include": [
+    "packages/domain-models/src/**/*.ts",
+    "packages/domain-models/tests/**/*.ts",
+    "packages/domain-models/vitest.config.ts"
+  ],
+  "exclude": [
+    "node_modules",
+    "packages/domain-models/dist"
+  ]
+}

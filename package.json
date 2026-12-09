@@ -1,0 +1,12 @@
+{
+  "name": "nexova-domain-models-workspace",
+  "private": true,
+  "workspaces": [
+    "packages/domain-models"
+  ],
+  "scripts": {
+    "typecheck": "npm run --workspace=@nexova/domain-models typecheck",
+    "demo": "npm run --workspace=@nexova/domain-models demo",
+    "test": "npm run --workspace=@nexova/domain-models test"
+  }
+}
