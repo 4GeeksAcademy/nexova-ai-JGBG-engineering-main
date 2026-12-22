@@ -1,0 +1,7 @@
+/node_modules/
+/coverage/
+/*.tsbuildinfo
+/packages/domain-models/node_modules/
+/packages/domain-models/dist/
+/packages/domain-models/coverage/
+/packages/domain-models/**/*.tsbuildinfo
